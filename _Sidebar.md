@@ -1,8 +1,12 @@
 <details>
-<summary> 📜 Documents works </summary>
+<summary> ♾️About Us </summary>
+<div markdown="1">
 
-- [📄 Google SpreadSheet](https://docs.google.com/spreadsheets/d/15x80cGy4ECKIpH4EP_-EvXJTEqXK1L6m5Cxgs4S5DWI/edit?gid=0#gid=0)
+- [[❔ What is ISB ?]]
+- [[❔ What does ISB for ?]]
+- [[❔ What can we do at ISB ?]]
 
+</div>
 </details>
 
 <details>
@@ -13,4 +17,11 @@
 - [🙋‍♀️ Lee Deuborah(이드보라)](https://github.com/Bodrami)
 
 </div>
+</details>
+
+<details>
+<summary> 📜 Documents works </summary>
+
+- [📄 Google SpreadSheet](https://docs.google.com/spreadsheets/d/15x80cGy4ECKIpH4EP_-EvXJTEqXK1L6m5Cxgs4S5DWI/edit?gid=0#gid=0)
+
 </details>
